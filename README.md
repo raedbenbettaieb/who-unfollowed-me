@@ -11,7 +11,7 @@ Find out who you follow on Instagram that **doesn't follow you back**, using the
 
 ## 🚀 Use it
 
-**Online:** open the live page → https://raedbenbettaieb-cyber.github.io/who-unfollowed-me/
+**Online:** open the live page → **https://raedbenbettaieb.github.io/who-unfollowed-me/**
 
 **Offline:** download this repo (green **Code** button → **Download ZIP**), unzip it, and double-click `index.html`.
 
