@@ -1,0 +1,14 @@
+# Personal Instagram export files: never commit these
+followers*.html
+followers*.json
+following*.html
+following*.json
+connections/
+instagram-*/
+*.zip
+
+# Local tooling
+.claude/
+.vscode/
+Thumbs.db
+.DS_Store
